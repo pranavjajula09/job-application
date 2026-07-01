@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | Join Our Team</title>
+    <meta name="description" content="Explore exciting career opportunities. Join a team of elite professionals building the future.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar Header -->
+    <header class="container" style="padding: 2rem 0;">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <div class="logo">
+                <div style="display: flex; align-items: center; gap: 0.6rem;">
+                    <i class="fas fa-briefcase" style="font-size: 1.5rem; color: var(--accent);"></i>
+                    <span style="font-family: 'Outfit', sans-serif; font-size: 1.1rem; font-weight: 700; color: var(--primary); letter-spacing: 0.05em; text-transform: uppercase;">Careers</span>
+                </div>
+            </div>
+            <nav>
+                <a href="#apply-now" class="btn btn-primary" style="padding: 0.8rem 1.5rem; font-size: 0.85rem;">Careers Portal</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>Shape the Future <br>Through Excellence</h1>
+                <p>We are searching for world-class talent to lead our most ambitious projects. Join a culture of innovation, integrity, and relentless pursuit of excellence.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center;">
+                    <a href="#apply-now" class="btn btn-primary">Start Your Journey</a>
+                    <a href="#benefits" class="btn" style="background: rgba(255,255,255,0.1); color: white; border: 1px solid rgba(255,255,255,0.3); backdrop-filter: blur(5px);">Why Join Us?</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section id="benefits" class="benefits">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Professional Excellence</h2>
+                    <p>We provide a premium environment for our professionals to thrive.</p>
+                </div>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Career Growth</h3>
+                        <p>Accelerated career paths with mentorship from industry leaders and global project exposure.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Stability & Security</h3>
+                        <p>Join a stable, market-leading organization with a legacy of success and long-term vision.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fas fa-globe"></i>
+                        <h3>Global Impact</h3>
+                        <p>Work on projects that matter, influencing industries across 50+ countries worldwide.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Job Application Section -->
+        <section id="apply-now" class="apply-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Job Application</h2>
+                    <p>Complete the form below to start your journey with us.</p>
+                </div>
+
+                <div class="form-container">
+                    <form id="applicationForm" novalidate>
+                        <div class="form-group" id="nameGroup">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" name="fullName" class="form-control" placeholder="John Doe" required>
+                            <span class="error-message">FullName is required</span>
+                        </div>
+
+                        <div class="form-group" id="emailGroup">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="john@example.com" required>
+                            <span class="error-message">Please enter a valid email address</span>
+                        </div>
+
+                        <div class="form-group" id="phoneGroup">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="form-control" placeholder="1234567890" required>
+                            <span class="error-message">Phone number must contain only numbers</span>
+                        </div>
+
+                        <div class="form-group" id="messageGroup">
+                            <label for="message">Why should we hire you?</label>
+                            <textarea id="message" name="message" class="form-control" placeholder="Tell us about yourself and your experience..." required></textarea>
+                            <span class="error-message">Please provide a brief message</span>
+                        </div>
+
+                        <button type="submit" id="submitBtn" class="btn btn-primary submit-btn">
+                            <div class="loading-spinner"></div>
+                            <span>Submit Application</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-content">
+            <div class="success-icon">✓</div>
+            <h3>Application Received!</h3>
+            <p>Thank you for applying. Our recruitment team will carefully review your application and get back to you shortly.</p>
+            <button class="btn btn-primary" onclick="closeModal()">Great, Thanks!</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1rem;">
+                        <i class="fas fa-briefcase" style="font-size: 1.75rem; color: var(--accent);"></i>
+                        <span style="font-family: 'Outfit', sans-serif; font-size: 1.2rem; font-weight: 700; color: #fff; letter-spacing: 0.05em; text-transform: uppercase;">Careers</span>
+                    </div>
+                    <p style="color: #94a3b8;">Building great teams and exceptional careers worldwide.</p>
+                </div>
+                <div class="footer-info">
+                    <h4>Get In Touch</h4>
+                    <p>Email: careers@ourcompany.com</p>
+                    <p>Phone: +1 (555) 000-0000</p>
+                    <p>Address: 500 Executive Plaza, London, UK</p>
+                </div>
+                <div class="footer-info">
+                    <h4>Connect</h4>
+                    <p><a href="#" style="color: #94a3b8;">LinkedIn</a></p>
+                    <p><a href="#" style="color: #94a3b8;">Twitter</a></p>
+                    <p><a href="#" style="color: #94a3b8;">Instagram</a></p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 All rights reserved. | <a href="#" style="color: inherit;">Privacy Policy</a> | <a href="#" style="color: inherit;">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
